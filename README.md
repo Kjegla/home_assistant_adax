@@ -1,3 +1,18 @@
+> [!WARNING]
+> **This fork is archived and no longer maintained.**
+>
+> Adax has been built into Home Assistant since 2021.8, by the same author as the
+> original custom component. That's why the original repo hasn't had a commit since
+> April 2021. The built-in integration supports both cloud and local mode, and gives
+> you energy sensors in cloud mode, so there's no reason to run this anymore.
+>
+> If you have this installed as a custom component: delete `custom_components/adax`
+> and restart Home Assistant. The built-in integration picks up your existing cloud
+> config entry, so there's no need to set it up again.
+>
+> I forked it because the original stopped loading on newer HA versions. Those fixes
+> were in upstream PR Danielhiversen/home_assistant_adax#54, which is now closed.
+
 # Adax heaters
 ![Validate with hassfest](https://github.com/Danielhiversen/home_assistant_adax/workflows/Validate%20with%20hassfest/badge.svg)
 [![GitHub Release][releases-shield]][releases]
